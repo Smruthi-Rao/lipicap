@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Real-time Multilingual Captions</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<header>
+		<h1>Accessible Live Captions</h1>
+		<div class="controls">
+			<label>Target language
+				<select id="targetLang">
+					<option value="hi">Hindi</option>
+					<option value="bn">Bengali</option>
+					<option value="ta">Tamil</option>
+					<option value="te">Telugu</option>
+					<option value="mr">Marathi</option>
+					<option value="gu">Gujarati</option>
+					<option value="kn">Kannada</option>
+					<option value="ml">Malayalam</option>
+					<option value="pa">Punjabi</option>
+					<option value="en">English</option>
+				</select>
+			</label>
+			<label>Reading level
+				<select id="readingLevel">
+					<option value="basic">Basic</option>
+					<option value="standard">Standard</option>
+				</select>
+			</label>
+			<label>
+				<input type="checkbox" id="simplify" checked /> Simplify captions
+			</label>
+			<label>
+				<input type="checkbox" id="highContrast" /> High contrast
+			</label>
+			<label>Font size
+				<input type="range" id="fontSize" min="18" max="48" value="28" />
+			</label>
+			<button id="startBtn">Start Captions</button>
+			<button id="stopBtn" disabled>Stop</button>
+		</div>
+	</header>
+	<main>
+		<section id="captions" aria-live="polite" aria-atomic="false"></section>
+	</main>
+	<script src="app.js"></script>
+</body>
+</html>
+
+
